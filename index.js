@@ -1,1 +1,1 @@
-console.log("DevSecOps Pipeline Running");
+console.log("Pipeline triggered automatically");
