@@ -1,1 +1,1 @@
-console.log("DevSecOps Pipeline Running");
+console.log("Automatic Trigger for Jenkins");
