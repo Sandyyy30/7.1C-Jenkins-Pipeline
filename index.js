@@ -1,1 +1,1 @@
-console.log("Automatic Jenkins Trigger Test");
+console.log("Automatic Trigger Test for Jenkins");
